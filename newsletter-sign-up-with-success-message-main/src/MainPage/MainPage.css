@@ -1,0 +1,114 @@
+.mainpage {
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(234, 29%, 20%);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem 1rem;
+    font-size: 14px;
+    border-radius: 1rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50%;
+    text-align: left;
+}
+
+.mainpageformsection {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+}
+
+.mainpageformsection ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    list-style: none;
+    padding: 0;
+}
+
+.mainpageformsection .list-item {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.mainpageformsection form {
+    display: flex;
+    flex-direction: column;
+}
+
+.mainpageformsection form input {
+    padding: 1rem;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 0.5rem;
+    border: 1px solid hsl(0, 0%,58%);
+    margin-bottom: 1rem;
+}
+.mainpageformsection .email-input {
+    border-color: hsl(4, 100%, 67%);
+    background-color: hsl(3, 77%, 88%);
+    color: hsl(4, 100%, 67%);
+    
+}
+.mainpageformsection .email-input::placeholder, .mainpageformsection .email-input:focus{
+    color: hsl(4, 100%, 67%);
+    opacity: 1;
+    border-color: hsl(4, 100%, 67%);
+}
+.mainpageformsection form input:focus {
+    outline: none;
+    border-color: hsl(234, 29%, 20%);
+}
+
+.mainpageimgsection {
+    width: 100%;
+    min-height: 500px;
+    background-image: url('../assets/images/illustration-sign-up-desktop.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    flex: 0 0 50%;
+    border-radius: 1rem;
+}
+
+
+
+
+@media (max-width: 700px) {
+    .mainpage {
+        flex-direction: column-reverse;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100vh;
+        min-width: 0;
+        border-radius: 0;
+        gap: 0;
+        align-items: stretch;
+    }
+
+    .mainpageformsection {
+        padding: 1rem;
+        height: auto;
+    }
+
+    .mainpageimgsection {
+        width: 100%;
+        flex: 0 0 40vh;
+        min-height: 40vh;
+        background-image: url('../assets/images/illustration-sign-up-mobile.svg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-radius: 0 0 1rem 1rem;
+    }
+}

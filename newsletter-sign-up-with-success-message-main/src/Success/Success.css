@@ -1,0 +1,50 @@
+.success {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 1rem;
+    justify-content: center;
+    padding: 1rem;
+    margin: 0;
+    border: none;
+    width: 100%;
+    height: 100vh;
+    background-color: hsl(0, 0%, 100%);
+}
+
+.success h1 {
+    font-size: 48px;
+    letter-spacing: -1.68px;
+    line-height: 100%;
+    margin: 0 0 16px;
+    font-weight: 700;   
+    
+}
+
+.success button {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+@media (min-width: 750px) {
+    .success {
+        padding: 2rem;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: auto;
+        height: auto;
+        border-radius: 1rem;
+        max-width: 400px;
+    }
+
+    .success button {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+}
+
+

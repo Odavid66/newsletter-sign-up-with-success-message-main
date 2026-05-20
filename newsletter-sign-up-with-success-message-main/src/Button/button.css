@@ -1,0 +1,2 @@
+.btn{background-color: hsl(234, 29%, 20%);color: hsl(0, 0%, 100%); padding: 1rem 3rem ; border: none; border-radius: 0.5rem; cursor: pointer; transition: background-image 2s ease;}
+.btn:hover{background-image: linear-gradient(90deg, hsl(348, 100%, 60%), hsl(4, 100%, 67%));}
